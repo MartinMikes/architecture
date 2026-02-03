@@ -1,0 +1,11 @@
+@ASP.NET.Core.Web.API.Native.AOT_HostAddress = http://localhost:5244
+
+GET {{ASP.NET.Core.Web.API.Native.AOT_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{ASP.NET.Core.Web.API.Native.AOT_HostAddress}}/todos/1
+Accept: application/json
+
+###
